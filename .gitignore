@@ -1,0 +1,5 @@
+config.env
+*.log
+telegram_workdir/
+*.tmp
+*.bak
